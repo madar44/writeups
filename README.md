@@ -1,4 +1,4 @@
-# writeups
+# Writeups
 
 Pentest ve red team çalışmalarımda çözdüğüm lab'ların notları. Çoğu PortSwigger ve Siber Vatan lab'ları, ilerleyen dönemde kendi kurduğum ortamlardan da eklenecek.
 
