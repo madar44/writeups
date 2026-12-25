@@ -11,6 +11,7 @@ Notlarda amaç çözümü kopyalamak değil; neyi denediğimi, nerede takıldı�
 | 2026-12-10 | Burp Intruder ile brute force | Siber Vatan lab | Tamamlandı |
 | 2026-12-11 | WHERE clause SQL injection ile gizli veriye erişim | PortSwigger lab (Apprentice) | Tamamlandı |
 | 2026-12-11 | SQL injection login page bypass | PortSwigger lab (Apprentice) | Tamamlandı |
+| 2026-12-25 | Exploiting LLM APIs with Excessive Agency | PortSwigger lab (Apprentice) | Tamamlandı |
 
 
 # Not
